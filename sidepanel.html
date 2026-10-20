@@ -81,55 +81,6 @@
         background: #a78bfa;
       }
 
-      .icon-btn {
-        width: 28px;
-        height: 28px;
-        border-radius: 8px;
-        border: 1px solid #2a2a2a;
-        background: #1a1a1a;
-        color: #888;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        cursor: pointer;
-        font-size: 14px;
-        transition: all 0.15s;
-      }
-      .icon-btn:hover {
-        color: #a78bfa;
-        border-color: #7c3aed;
-      }
-
-      /* ── API key banner ── */
-      .key-banner {
-        display: none;
-        align-items: center;
-        justify-content: space-between;
-        gap: 10px;
-        background: #2d1f4e;
-        border-bottom: 1px solid #7c3aed;
-        padding: 10px 18px;
-        font-size: 12px;
-        color: #d9c9f7;
-        flex-shrink: 0;
-      }
-      .key-banner.show {
-        display: flex;
-      }
-      .key-banner button {
-        flex-shrink: 0;
-        background: #7c3aed;
-        border: none;
-        color: white;
-        padding: 6px 10px;
-        border-radius: 6px;
-        font-size: 11px;
-        cursor: pointer;
-      }
-      .key-banner button:hover {
-        background: #6d28d9;
-      }
-
       /* ── Tab bar ── */
       .tabs {
         display: flex;
@@ -412,13 +363,7 @@
           <div class="toggle-dot"></div>
           Focus mode
         </div>
-        <div class="icon-btn" id="settings-btn" title="Settings">⚙</div>
       </div>
-    </div>
-
-    <div class="key-banner" id="key-banner">
-      <span>Add your Groq API key to enable AI features.</span>
-      <button id="key-banner-btn">Add key</button>
     </div>
 
     <div class="tabs">
@@ -453,25 +398,17 @@
       </div>
 
       <div id="highlights-container">
-        <p style="font-size: 13px; color: #555">
-          Run an analysis first to see highlights.
-        </p>
+        <p style="font-size: 13px; color: #555">Run an analysis first to see highlights.</p>
       </div>
     </div>
 
     <!-- Q&A Panel -->
     <div class="panel" id="panel-qa">
       <div class="qa-history" id="qa-history">
-        <p style="font-size: 13px; color: #555">
-          Ask anything about this page.
-        </p>
+        <p style="font-size: 13px; color: #555">Ask anything about this page.</p>
       </div>
       <div class="qa-input-row">
-        <input
-          class="qa-input"
-          id="qa-input"
-          placeholder="What is this page about?"
-        />
+        <input class="qa-input" id="qa-input" placeholder="What is this page about?" />
         <button class="qa-send" id="qa-send">↑</button>
       </div>
     </div>

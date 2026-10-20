@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background: #0f0f0f;
+}
+
+body {
+  width: 236px;
+  padding: 8px;
+  font-family: -apple-system, sans-serif;
+  background: transparent;
+  color: #f0f0f0;
+  text-align: center;
+}
+
+.card {
+  background: #161616;
+  border: 1px solid #2a2a2a;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.logo {
+  font-size: 16px;
+  font-weight: 700;
+  color: #a78bfa;
+  margin-bottom: 6px;
+}
+
+.sub {
+  font-size: 12px;
+  color: #f8f4f4;
+  margin-bottom: 14px;
+}
+
+.btn {
+  width: 100%;
+  padding: 9px;
+  border: none;
+  background: #7c3aed;
+  color: white;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #6d28d9;
+}
